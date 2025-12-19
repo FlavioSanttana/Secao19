@@ -7,7 +7,7 @@
 <title>Set propriedades</title>
 </head>
 <body>
-<jsp:useBean id="user" class="org.studyeasy.beans.User" scope="application"></jsp:useBean>
+<jsp:useBean id="user" class="org.studyeasy.beans.User" scope="session"></jsp:useBean>
 <jsp:setProperty property="firstName" name="user" value="Flávio"/>
 <jsp:setProperty property="lastName" name="user" value="Santana"/>
 
