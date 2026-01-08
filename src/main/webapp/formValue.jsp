@@ -9,8 +9,9 @@
 <body>
 Values submitted to forms <br/>
 <jsp:useBean id="user" class="org.studyeasy.beans.User" scope="session"></jsp:useBean>
+<jsp:setProperty property="*" name="user" />
 
-First name: <jsp:getProperty property="firstName" name="user"/>
+First name: <jsp:getProperty property="firstName" name="user" />
 <br/>
 Last name: <jsp:getProperty property="lastName" name="user"/>
 

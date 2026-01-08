@@ -8,7 +8,7 @@
 </head>
 <body>
 Submit form<br/>
-<jsp:useBean id="user" class="org.studyeasy.beans.User" scope="session"></jsp:useBean>
+<jsp:useBean id="user" class="org.studyeasy.beans.User" scope="session"/>
 <form action="formValue.jsp">
 First name: <input type="text" name="firstName" value='<jsp:getProperty property="firstName" name="user"/>'>
 <br/>

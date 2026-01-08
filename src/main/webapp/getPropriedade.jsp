@@ -7,7 +7,7 @@
 <title>Get propriedades</title>
 </head>
 <body>
-<jsp:useBean id="user" class="org.studyeasy.beans.User" scope="application"></jsp:useBean>
+<jsp:useBean id="user" class="org.studyeasy.beans.User" scope="session"/>
 Name: <jsp:getProperty property="firstName" name="user"/>
 <br/>
 Sobrenome: <jsp:getProperty property="lastName" name="user"/>
